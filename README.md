@@ -406,6 +406,7 @@
 
 ## Go 
 
+- [zJay26/codex-usage](https://github.com/zJay26/codex-usage) - Codex Usage — Local-first Codex usage analytics · 逐电脑/模型/项目/会话 Token 用量明细与 API 等价成本，支持 Windows/Linux/Mac。
 - [DIYgod/pinky](https://github.com/DIYgod/pinky) - Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.
 - [egoist/mygo](https://github.com/egoist/mygo) - Develop desktop apps with native UI or web frontend in Go
 - [HyNetworks/OpenGFW](https://github.com/HyNetworks/OpenGFW) - OpenGFW is your very own DIY Great Firewall of China
@@ -2087,7 +2088,7 @@
 - [LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird) - Truly independent web browser
 - [dani-garcia/vaultwarden](https://github.com/dani-garcia/vaultwarden) - Unofficial Bitwarden compatible server written in Rust, formerly known as bitwarden_rs
 - [ns2250225/filetime](https://github.com/ns2250225/filetime) - 单文件版本管理软件
-- [harshsinghsv/swiftdl](https://github.com/harshsinghsv/swiftdl) - Fast, resumable download manager with a browser extension. Many connections per file, instant resume, IDM-style download windows. Rust + Tauri.
+- [harshsinghsv/swiftdl](https://github.com/harshsinghsv/swiftdl) - Free, open-source IDM alternative for Windows, macOS and Linux. Up to 32 connections per file, crash-safe resume, browser extension, video downloads and torrents. Rust + Tauri.
 - [storytold/photocraft](https://github.com/storytold/photocraft) - PhotoCraft: An open-source photo editor written from scratch in pure Rust
 - [fabio-rovai/open-ontologies](https://github.com/fabio-rovai/open-ontologies) - Plan, apply and roll back changes to a production ontology, with a blast radius report and a proof an auditor can re-check.
 - [egoist/quickgui](https://github.com/egoist/quickgui) - An experimental GPU-rendered GUI framework, no webview.
