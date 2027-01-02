@@ -2400,7 +2400,7 @@
 ## TypeScript 
 
 - [FrigadeHQ/yogurt](https://github.com/FrigadeHQ/yogurt) - Private AI meeting notes that stay on your computer. No meeting bot. Free and open source for Mac, Windows and Linux. An alternative to Granola, Otter and Fireflies.
-- [0xfe-project/eta](https://github.com/0xfe-project/eta) - Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.
+- [0xfe-project/ETA](https://github.com/0xfe-project/ETA) - Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.
 - [dandanliangle/multi-cloud-drive-manager](https://github.com/dandanliangle/multi-cloud-drive-manager) - 云桥 CloudBridge：多网盘管理工具，支持百度网盘 / 阿里云盘 / 夸克网盘 / 中国移动云盘，含跨盘转存、批量分享、分享健康度巡检与闲管家同步。Windows 桌面版 + x86 Docker 版。
 - [kuratlielia/uiarc](https://github.com/kuratlielia/uiarc) - Free, open source React components and blocks with motion built in. Install with the shadcn CLI or copy the code.
 - [starc007/ui-components](https://github.com/starc007/ui-components) - Free animated components for React, Next.js and React Native.
